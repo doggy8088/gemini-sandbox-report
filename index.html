@@ -374,9 +374,11 @@ td.mono {
   font-size: var(--text-sm);
   color: var(--ink-muted);
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 16px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
 }
 
 .site-footer a {
@@ -1101,13 +1103,13 @@ h2 {
   <section class="section" id="toc">
     <div class="wrap">
       <div class="section-head">
-        <h2>章節目錄：每一個錨點都是書籤</h2>
+        <h2>章節目錄</h2>
         <div class="section-head-actions">
           <a class="backlink" href="#top">回到頁首</a>
         </div>
       </div>
 
-      <p class="section-lead">本頁不含 JavaScript，所有互動元件都已改寫為靜態內容；下表列出全部章節與對應的錨點 ID，可直接加為瀏覽器書籤或分享特定段落。</p>
+      <p class="section-lead">以下列出全部章節與對應的錨點 ID，可直接加為瀏覽器書籤或分享特定段落。</p>
 
       <div class="toc-grid">
         <div class="toc-group">
@@ -2733,7 +2735,6 @@ h2 {
 
 <footer class="wrap site-footer" id="footer">
   <span>Copyright © 2026 <a href="https://www.facebook.com/will.fans/" target="_blank" rel="noopener noreferrer">Will 保哥</a></span>
-  <span>靜態單頁報告 · 無 JavaScript · 章節錨點可直接加為書籤</span>
 </footer>
 
 </body>
